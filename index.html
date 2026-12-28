@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Para ti 🎄🐱</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<audio id="bg-music" loop preload="auto"></audio>
+  <div class="bg-decor" id="bg-decor"></div>
+  <div class="floating-kitties" id="floating-kitties"></div>
+  <button class="music-btn" id="music-btn">🎄</button>
+
+  <!-- LOCK -->
+  <div class="screen active" id="lock-screen">
+    <div class="lock-card">
+      <div class="start-icons"><span>🎄</span><span style="font-size:40px">🐱</span><span>🎄</span></div>
+      <div class="lock-title">Para ti</div>
+      <div class="lock-subtitle">Esto solo se abre con tu nombre</div>
+      <input type="text" id="name-input" placeholder="Tu nombre" autocomplete="off" />
+      <button id="open-btn">Abrir</button>
+      <div class="error-msg" id="error-msg">Ese no es el nombre correcto 💔</div>
+    </div>
+  </div>
+
+  <!-- ENVELOPE -->
+  <div class="screen" id="envelope-screen">
+    <div class="name-header">
+      Desi
+      <img class="kitty-inline" id="header-kitty" src="" alt="🐱" />
+    </div>
+    <div class="subtitle-header">Para ti, con todo mi cariño</div>
+
+    <div class="envelope-container" id="envelope-btn">
+      <div class="envelope" id="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-side-l"></div>
+        <div class="envelope-side-r"></div>
+        <div class="envelope-body"></div>
+        <div class="envelope-heart">❤️</div>
+      </div>
+      <div class="floating-hearts" id="hearts-container"></div>
+    </div>
+    <div class="tap-hint">Toca el sobre para abrir</div>
+  </div>
+
+  <!-- LETTER -->
+  <div class="screen" id="letter-screen">
+    <div style="text-align:center; margin-bottom:18px; position:relative; z-index:2;">
+      <div class="name-header" style="font-size:42px;">Desi <span style="font-size:28px">❤️</span></div>
+      <div class="subtitle-header" style="margin-bottom:0">Para ti, con todo mi cariño</div>
+    </div>
+    <div class="letter-card">
+      <div class="letter-title">Para Desire ❤️</div>
+      <div class="letter-content" id="letter-content"></div>
+      <div class="letter-nav">
+        <button class="nav-btn" id="prev-btn">Anterior</button>
+        <span class="page-indicator" id="page-indicator">1 / 2</span>
+        <button class="nav-btn primary" id="next-btn">Siguiente</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- GAME -->
+  <div class="screen" id="game-screen">
+    <div class="game-card">
+      <button class="restart-btn" id="restart-game">Reiniciar</button>
+      <div class="game-title">Atrapa a los gatitos</div>
+      <div class="game-subtitle">Toca los gatitos navideños que saltan 🎄</div>
+      <div class="game-area" id="game-area"></div>
+      <div class="score" id="score">Atrapados: 0 / 6</div>
+    </div>
+  </div>
+
+  <!-- FINAL -->
+  <div class="screen" id="final-screen">
+    <div class="final-card">
+      <img src="orange-kitty.png" alt="gatito" style="width:110px;height:auto;margin-bottom:8px;filter:drop-shadow(0 4px 10px rgba(0,0,0,0.2));" />
+      <div class="final-title">¡Los atrapaste todos!</div>
+      <div class="final-text">
+        Tu próximo regalo
+      </div>
+      <a href="https://lawlel33.github.io/dessss/" target="_blank" rel="noopener"
+         style="display:inline-block; margin: 12px 0 18px; padding: 12px 24px; border-radius: 50px;
+                background: linear-gradient(135deg, #c45c5c, #a83c3c); color: white; text-decoration: none;
+                font-size: 15px; font-weight: 500; box-shadow: 0 4px 14px rgba(168,60,60,0.35);">
+        Abrir mi regalo ✨
+      </a>
+      <button class="nav-btn" style="width:100%; margin-top: 6px;" onclick="location.reload()">Volver a empezar</button>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
